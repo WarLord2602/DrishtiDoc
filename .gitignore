@@ -1,0 +1,20 @@
+# Environment files
+.env
+**/.env
+**/.env.*
+
+# Node
+node_modules/
+**/node_modules/
+dist/
+
+# Python
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Temp uploads
+backend/uploads/*
+!backend/uploads/.gitkeep

@@ -1,4 +1,3 @@
-```markdown
 # DrishtiDoc
 
 **DrishtiDoc** is a full-stack, AI-powered document OCR and form auto-filling web application. Users store their identity documents once in a secure vault and automatically populate any blank form by uploading a file or snapping a photo with their camera.
@@ -32,7 +31,6 @@
 * **Secure Authentication:** Stateless JWT authentication with password hashing and per-user data isolation in MongoDB.
 
 ---
-
 ## Project Structure
 
 ```text
